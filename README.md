@@ -156,7 +156,7 @@ flowchart TD
 │   ├── raw/
 │   │   └── superstore.csv
 │   ├── cleaned_superstore.csv
-│   └── cleaned_superstore.py
+│  
 ├── database/
 │   └── superstore.db
 ├── requirements.txt
