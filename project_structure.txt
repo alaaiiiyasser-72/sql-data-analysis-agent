@@ -1,0 +1,42 @@
+.
+├── .gitignore
+├── README.md
+├── app.py
+├── data
+│   ├── cleaned_superstore.csv
+│   ├── cleaned_superstore.py
+│   └── raw
+│       └── superstore.csv
+├── database
+│   └── superstore.db
+├── outputs
+│   └── visualizations
+│       └── visualization.html
+├── project_structure.txt
+├── requirements.txt
+├── src
+│   ├── agent
+│   │   ├── __init__.py
+│   │   └── graph.py
+│   ├── clean_data.py
+│   ├── database.py
+│   ├── database_manager.py
+│   ├── explore_data.py
+│   ├── tests
+│   │   ├── test_agent.py
+│   │   ├── test_data_summary_tool.py
+│   │   ├── test_database_manager.py
+│   │   ├── test_queries.py
+│   │   ├── test_sql_validator.py
+│   │   └── test_tools.py
+│   ├── tools
+│   │   ├── __init__.py
+│   │   ├── database_tools.py
+│   │   ├── tool_calling.py
+│   │   └── visualization_tools.py
+│   └── utils
+│       ├── __init__.py
+│       └── sql_validator.py
+└── test_chart.html
+
+11 directories, 29 files

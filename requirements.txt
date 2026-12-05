@@ -1,0 +1,10 @@
+pandas
+sqlalchemy
+python-dotenv
+streamlit
+plotly
+langchain
+langchain-community
+langchain-groq
+langgraph
+streamlit
