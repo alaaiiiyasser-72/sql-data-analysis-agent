@@ -350,5 +350,4 @@ submitting a pull request.
 
 ## License
 
-Add a license file and specify the project license here before
-distributing the repository.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
